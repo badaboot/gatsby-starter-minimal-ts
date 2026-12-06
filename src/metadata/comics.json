@@ -943,5 +943,30 @@
     "filename": "underwear.jpg",
     "created": "2026-11-06",
     "categories": ["misc"]
+  },
+  {
+    "filename": "age-social-media.jpg",
+    "created": "2026-12-06",
+    "categories": ["art"]
+  },
+  {
+    "filename": "best-revenge.jpg",
+    "created": "2026-12-06",
+    "categories": ["art"]
+  },
+  {
+    "filename": "stock-returns.jpg",
+    "created": "2026-12-06",
+    "categories": ["money"]
+  },
+  {
+    "filename": "to-do-AI.jpg",
+    "created": "2026-12-06",
+    "categories": ["ai"]
+  },
+  {
+    "filename": "writer-nightmare.jpg",
+    "created": "2026-12-06",
+    "categories": ["work"]
   }
 ]
